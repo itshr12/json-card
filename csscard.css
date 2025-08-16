@@ -1,0 +1,42 @@
+#cont{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 19px;
+    row-gap: 90px;
+    text-align: center;
+
+
+}
+
+#pagcon{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+}
+.item{
+    border: 2px black solid;
+    height: 150px;
+    width: 190px;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    
+}
+
+.page-item.active{
+    background-color: green;
+}
+
+.page-item {
+    margin: 0 5px;
+    cursor: pointer;
+    padding: 8px 16px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
